@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أهداف 2026</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", Tahoma, Arial; }
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #667eea, #25921c);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 70px 20px 120px;
+      text-align: center;
+      position: relative;
+      z-index: 2
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    .waves {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 30vh;
+      min-height: 150px;
+      max-height: 300px;
+    }
+
+    .parallax > use {
+      animation: move-forever 25s cubic-bezier(.55,.5,.45,.5) infinite;
+    }
+
+    .parallax > use:nth-child(1) { animation-duration: 7s; }
+    .parallax > use:nth-child(2) { animation-duration: 10s; }
+    .parallax > use:nth-child(3) { animation-duration: 13s; }
+    .parallax > use:nth-child(4) { animation-duration: 20s; }
+
+    @keyframes move-forever {
+      0% { transform: translate3d(-90px,0,0); }
+      100% { transform: translate3d(85px,0,0); }
+    }
+
+    section {
+      background: #fff;
+      color: #333;
+      padding: 80px 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      background: #f9f9ff;
+      border-radius: 18px;
+      padding: 25px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+
+    .card:hover { transform: translateY(-5px); }
+
+    .card h2 {
+      color: #764ba2;
+      margin-bottom: 15px;
+      font-size: 1.4rem;
+    }
+
+    .card ul {
+      list-style: none;
+      line-height: 2;
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>2026✨❤️</h1>
+    <p>خطة وأهداف السنة الجديدة</p>
+  </header>
+
+  <svg class="waves" xmlns="http://www.w3.org/2000/svg" viewBox="0 24 150 28" preserveAspectRatio="none">
+    <defs>
+      <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s58 18 88 18 58-18 88-18 58 18 88 18v44h-352z" />
+    </defs>
+    <g class="parallax">
+      <use href="#gentle-wave" x="48" y="0" fill="rgba(255,255,255,0.7)" />
+      <use href="#gentle-wave" x="48" y="3" fill="rgba(255,255,255,0.5)" />
+      <use href="#gentle-wave" x="48" y="5" fill="rgba(255,255,255,0.3)" />
+      <use href="#gentle-wave" x="48" y="7" fill="#fff" />
+    </g>
+  </svg>
+
+  <section>
+    <div class="grid">
+      <div class="card">
+        <h2>أهداف شخصية</h2>
+        <ul>
+          <li>• ارجع جسمي اقوي </li>
+          <li>• اطور من ذكائي</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>أهداف دراسية</h2>
+        <ul>
+          <li>• اجيب GPA 3.5</li>
+          <li>• اتعلم البرمجه كامله</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>أهداف روحية</h2>
+        <ul>
+          <li>• اقرب من ربنا</li>
+          <li>•  الاستمرارية</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>أهداف مهنية</h2>
+        <ul>
+          <li>• اشتغل و اطور من ذاتي</li>
+          <li>• اكتساب خبرةالبرمجه</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>أهداف تجارية</h2>
+        <ul>
+          <li>• بدء مشروع خاص</li>
+          <li>•  اجيب BMW </li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>أهداف علاقات</h2>
+        <ul>
+          <li>• اضرب محمد</li>
+          <li>• اطحن بعض زملائي</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
